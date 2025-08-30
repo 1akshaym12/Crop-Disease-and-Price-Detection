@@ -1,0 +1,409 @@
+/* Customer Dashboard Specific Styles */
+.customer-dashboard .sidebar {
+    background-color: var(--secondary-dark);
+}
+
+.customer-dashboard .nav-item.active {
+    background-color: rgba(255, 152, 0, 0.2);
+    color: var(--accent-light);
+    border-left-color: var(--accent-light);
+}
+
+/* Dashboard Sections */
+.dashboard-section {
+    background-color: white;
+    border-radius: var(--border-radius-lg);
+    padding: var(--spacing-5);
+    margin-bottom: var(--spacing-5);
+    box-shadow: var(--box-shadow);
+}
+
+.section-header {
+    margin-bottom: var(--spacing-4);
+    text-align: center;
+}
+
+.section-header h2 {
+    color: var(--neutral-900);
+    margin-bottom: var(--spacing-2);
+}
+
+.section-header p {
+    color: var(--neutral-600);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Crop Price Search */
+.crop-price-search {
+    max-width: 700px;
+    margin: 0 auto var(--spacing-5);
+}
+
+.search-input {
+    display: flex;
+    position: relative;
+    margin-bottom: var(--spacing-3);
+}
+
+.search-input svg {
+    position: absolute;
+    left: var(--spacing-3);
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--neutral-500);
+}
+
+.search-input input {
+    flex: 1;
+    padding: var(--spacing-3) var(--spacing-3) var(--spacing-3) calc(var(--spacing-3) * 2 + 20px);
+    border: 2px solid var(--neutral-300);
+    border-right: none;
+    border-radius: var(--border-radius-md) 0 0 var(--border-radius-md);
+    font-size: 1rem;
+    transition: var(--transition);
+}
+
+.search-input input:focus {
+    border-color: var(--primary-color);
+    outline: none;
+}
+
+.search-btn {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 0 var(--spacing-4);
+    border-radius: 0 var(--border-radius-md) var(--border-radius-md) 0;
+    cursor: pointer;
+    transition: var(--transition);
+    font-weight: 500;
+}
+
+.search-btn:hover {
+    background-color: var(--primary-dark);
+}
+
+.popular-crops {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--spacing-2);
+}
+
+.popular-label {
+    color: var(--neutral-600);
+    font-size: 0.9rem;
+    margin-right: var(--spacing-1);
+}
+
+.crop-tag {
+    background-color: var(--neutral-200);
+    border: none;
+    padding: var(--spacing-1) var(--spacing-3);
+    border-radius: 20px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.crop-tag:hover {
+    background-color: var(--primary-light);
+    color: white;
+}
+
+.crop-price-result {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: var(--spacing-4);
+    border-radius: var(--border-radius-lg);
+    background-color: var(--neutral-100);
+    border: 1px solid var(--neutral-300);
+    display: none;
+}
+
+.crop-price-result.active {
+    display: block;
+    animation: fadeIn 0.5s ease forwards;
+}
+
+/* Image Analysis */
+.image-analysis-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.upload-options {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-4);
+    margin-bottom: var(--spacing-5);
+}
+
+.upload-option {
+    flex: 1;
+    max-width: 300px;
+}
+
+.upload-separator {
+    color: var(--neutral-500);
+    font-weight: 500;
+}
+
+.upload-label, .camera-capture-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 200px;
+    border: 2px dashed var(--neutral-400);
+    border-radius: var(--border-radius-lg);
+    cursor: pointer;
+    transition: var(--transition);
+    background: none;
+    text-align: center;
+    padding: var(--spacing-4);
+}
+
+.upload-label:hover, .camera-capture-btn:hover {
+    border-color: var(--primary-color);
+    background-color: rgba(76, 175, 80, 0.05);
+}
+
+.upload-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: rgba(76, 175, 80, 0.1);
+    color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: var(--spacing-3);
+}
+
+.upload-label span, .camera-capture-btn span {
+    font-weight: 500;
+    margin-bottom: var(--spacing-2);
+    color: var(--neutral-800);
+}
+
+.upload-label p, .camera-capture-btn p {
+    font-size: 0.9rem;
+    color: var(--neutral-600);
+}
+
+.image-preview-container {
+    background-color: var(--neutral-100);
+    border-radius: var(--border-radius-lg);
+    padding: var(--spacing-4);
+    border: 1px solid var(--neutral-300);
+    margin-bottom: var(--spacing-5);
+}
+
+.preview-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-3);
+}
+
+.preview-header h3 {
+    margin-bottom: 0;
+}
+
+.close-preview {
+    background: none;
+    border: none;
+    color: var(--neutral-600);
+    cursor: pointer;
+    padding: var(--spacing-1);
+    border-radius: 50%;
+    transition: var(--transition);
+}
+
+.close-preview:hover {
+    background-color: var(--neutral-200);
+    color: var(--neutral-900);
+}
+
+.image-preview {
+    margin-bottom: var(--spacing-4);
+    display: flex;
+    justify-content: center;
+}
+
+.image-preview img {
+    max-width: 100%;
+    max-height: 300px;
+    border-radius: var(--border-radius-md);
+    object-fit: contain;
+}
+
+.analyze-btn {
+    width: 100%;
+    padding: var(--spacing-3);
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: var(--border-radius-md);
+    font-weight: 500;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.analyze-btn:hover {
+    background-color: var(--primary-dark);
+}
+
+.analysis-result {
+    background-color: var(--neutral-100);
+    border-radius: var(--border-radius-lg);
+    padding: var(--spacing-4);
+    border: 1px solid var(--neutral-300);
+}
+
+/* Camera Modal */
+.camera-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    display: none;
+}
+
+.camera-modal.active {
+    display: flex;
+    animation: fadeIn 0.3s ease forwards;
+}
+
+.camera-container {
+    background-color: white;
+    border-radius: var(--border-radius-lg);
+    width: 90%;
+    max-width: 600px;
+    overflow: hidden;
+}
+
+.camera-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--spacing-3) var(--spacing-4);
+    border-bottom: 1px solid var(--neutral-300);
+}
+
+.camera-header h3 {
+    margin-bottom: 0;
+}
+
+.camera-header button {
+    background: none;
+    border: none;
+    color: var(--neutral-600);
+    cursor: pointer;
+    padding: var(--spacing-1);
+    border-radius: 50%;
+    transition: var(--transition);
+}
+
+.camera-header button:hover {
+    background-color: var(--neutral-200);
+    color: var(--neutral-900);
+}
+
+.camera-view {
+    width: 100%;
+    height: 400px;
+    background-color: black;
+    position: relative;
+}
+
+.camera-view video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.camera-controls {
+    display: flex;
+    justify-content: center;
+    padding: var(--spacing-3);
+    border-top: 1px solid var(--neutral-300);
+}
+
+.capture-btn {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: white;
+    border: 3px solid var(--primary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: var(--primary-color);
+    transition: var(--transition);
+}
+
+.capture-btn:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.capture-btn svg {
+    width: 30px;
+    height: 30px;
+}
+
+/* Responsive Adjustments for Customer Dashboard */
+@media (max-width: 768px) {
+    .upload-options {
+        flex-direction: column;
+        gap: var(--spacing-4);
+    }
+    
+    .upload-option {
+        max-width: 100%;
+    }
+    
+    .upload-separator {
+        padding: var(--spacing-2) 0;
+    }
+    
+    .camera-container {
+        height: 90%;
+    }
+    
+    .camera-view {
+        height: calc(100% - 130px);
+    }
+}
+
+/* Animations */
+@keyframes pulseEffect {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(76, 175, 80, 0.7);
+    }
+    70% {
+        transform: scale(1.05);
+        box-shadow: 0 0 0 10px rgba(76, 175, 80, 0);
+    }
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 0 rgba(76, 175, 80, 0);
+    }
+}
+
+.analyze-btn {
+    animation: pulseEffect 2s infinite;
+}

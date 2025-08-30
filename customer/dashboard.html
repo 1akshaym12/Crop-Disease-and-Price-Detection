@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Dashboard - AgriTech Portal</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/customer-dashboard.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container customer-dashboard">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h1 class="logo">AgriTech<span>Portal</span></h1>
+                <button class="menu-toggle" id="menuToggle">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+                </button>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layout-dashboard"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg>
+                    Dashboard
+                </a>
+                <a href="#crop-price-section" class="nav-item">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-tag"><path d="M12 2H2v10l9.29 9.29c.94.94 2.48.94 3.42 0l6.58-6.58c.94-.94.94-2.48 0-3.42L12 2Z"/><path d="M7 7h.01"/></svg>
+                    Crop Prices
+                </a>
+                <a href="#analyze-mushroom-section" class="nav-item">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-scan"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><line x1="8" x2="16" y1="12" y2="12"/></svg>
+                    Mushroom Analysis
+                </a>
+                <a href="#disease-detection-section" class="nav-item">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-microscope"><path d="M6 18h8"/><path d="M3 22h18"/><path d="M14 22a7 7 0 1 0 0-14h-1"/><path d="M9 14h2"/><path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z"/><path d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3"/></svg>
+                    Disease Detection
+                </a>
+                <a href="#" class="nav-item">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-history"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l4 2"/></svg>
+                    History
+                </a>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <a href="../index.html" class="logout-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-log-out"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" x2="9" y1="12" y2="12"/></svg>
+                    Logout
+                </a>
+            </div>
+        </aside>
+        
+        <main class="main-content">
+            <header class="dashboard-header">
+                <h1>Customer Dashboard</h1>
+                <div class="user-info">
+                    <span class="user-name">Ananya Sharma</span>
+                    <div class="user-avatar">
+                        <span>AS</span>
+                    </div>
+                </div>
+            </header>
+            
+            <section id="crop-price-section" class="dashboard-section">
+                <div class="section-header">
+                    <h2>Check Crop Prices</h2>
+                    <p>Enter a crop name to get the latest market price</p>
+                </div>
+                
+                <div class="crop-price-search">
+                    <div class="search-input">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-search"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                        <input type="text" id="cropNameInput" placeholder="Search for a crop (e.g., Rice, Wheat, Mushroom)">
+                        <button class="search-btn" id="searchCropBtn">Search</button>
+                    </div>
+                    
+                    <div class="popular-crops">
+                        <span class="popular-label">Popular:</span>
+                        <button class="crop-tag" data-crop="Rice">Rice</button>
+                        <button class="crop-tag" data-crop="Wheat">Wheat</button>
+                        <button class="crop-tag" data-crop="Mushroom">Mushroom</button>
+                        <button class="crop-tag" data-crop="Elephant Foot Yam">Elephant Foot Yam</button>
+                    </div>
+                </div>
+                
+                <div class="crop-price-result" id="cropPriceResult">
+                    <!-- Result will be displayed here after searching -->
+                </div>
+            </section>
+            
+            <section id="analyze-mushroom-section" class="dashboard-section">
+                <div class="section-header">
+                    <h2>Mushroom Classification</h2>
+                    <p>Upload or capture an image to identify mushroom species</p>
+                </div>
+                
+                <div class="image-analysis-container">
+                    <div class="upload-options">
+                        <div class="upload-option">
+                            <label for="mushroomFileUpload" class="upload-label">
+                                <div class="upload-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-upload"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" x2="12" y1="3" y2="15"/></svg>
+                                </div>
+                                <span>Upload Image</span>
+                                <p>Drag & drop or click to browse</p>
+                            </label>
+                            <input type="file" id="mushroomFileUpload" accept="image/*" hidden>
+                        </div>
+                        
+                        <div class="upload-separator">OR</div>
+                        
+                        <div class="upload-option">
+                            <button id="mushroomCameraCapture" class="camera-capture-btn">
+                                <div class="upload-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-camera"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
+                                </div>
+                                <span>Capture Image</span>
+                                <p>Use your device camera</p>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="image-preview-container" id="mushroomPreviewContainer" style="display: none;">
+                        <div class="preview-header">
+                            <h3>Image Preview</h3>
+                            <button class="close-preview" id="closeMushroomPreview">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                            </button>
+                        </div>
+                        <div class="image-preview">
+                            <img id="mushroomPreviewImage" src="#" alt="Preview">
+                        </div>
+                        <button class="analyze-btn" id="analyzeMushroomBtn">Analyze Mushroom</button>
+                    </div>
+                    
+                    <div class="analysis-result" id="mushroomAnalysisResult" style="display: none;">
+                        <!-- Result will be displayed here after analysis -->
+                    </div>
+                </div>
+            </section>
+            
+            <section id="disease-detection-section" class="dashboard-section">
+                <div class="section-header">
+                    <h2>Elephant Foot Yam Disease Detection</h2>
+                    <p>Upload or capture an image to detect diseases in elephant foot yam</p>
+                </div>
+                
+                <div class="image-analysis-container">
+                    <div class="upload-options">
+                        <div class="upload-option">
+                            <label for="yamFileUpload" class="upload-label">
+                                <div class="upload-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-upload"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" x2="12" y1="3" y2="15"/></svg>
+                                </div>
+                                <span>Upload Image</span>
+                                <p>Drag & drop or click to browse</p>
+                            </label>
+                            <input type="file" id="yamFileUpload" accept="image/*" hidden>
+                        </div>
+                        
+                        <div class="upload-separator">OR</div>
+                        
+                        <div class="upload-option">
+                            <button id="yamCameraCapture" class="camera-capture-btn">
+                                <div class="upload-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-camera"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
+                                </div>
+                                <span>Capture Image</span>
+                                <p>Use your device camera</p>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="image-preview-container" id="yamPreviewContainer" style="display: none;">
+                        <div class="preview-header">
+                            <h3>Image Preview</h3>
+                            <button class="close-preview" id="closeYamPreview">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                            </button>
+                        </div>
+                        <div class="image-preview">
+                            <img id="yamPreviewImage" src="#" alt="Preview">
+                        </div>
+                        <button class="analyze-btn" id="analyzeYamBtn">Detect Disease</button>
+                    </div>
+                    
+                    <div class="analysis-result" id="yamAnalysisResult" style="display: none;">
+                        <!-- Result will be displayed here after analysis -->
+                    </div>
+                </div>
+            </section>
+            
+            <div class="camera-modal" id="cameraModal">
+                <div class="camera-container">
+                    <div class="camera-header">
+                        <h3>Capture Image</h3>
+                        <button id="closeCameraModal">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                        </button>
+                    </div>
+                    
+                    <div class="camera-view">
+                        <video id="cameraView" autoplay playsinline></video>
+                    </div>
+                    
+                    <div class="camera-controls">
+                        <button id="captureCameraBtn" class="capture-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-camera"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
+                        </button>
+                        <canvas id="captureCanvas" style="display: none;"></canvas>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="../js/customer-dashboard.js"></script>
+</body>
+</html>
